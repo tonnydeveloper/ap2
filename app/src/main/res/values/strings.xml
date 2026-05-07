@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AP2</string>
+    <string name="title">CarPoolin</string>
+    <string name="subtitle">Drive and Save Money</string>
+    <string name="seta">-></string>
+    <string name="togo">Where are you going?</string>
+    <string name="origin">Origin</string>
+    <string name="finish">Finish</string>
+    <string name="date">Date</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="other">Other Date</string>
+    <string name="passengers">Passengers</string>
+    <string name="one">1</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="four">4</string>
+    <string name="search">Search</string>
+    <string name="older">Older Now</string>
+</resources>
